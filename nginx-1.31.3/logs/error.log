@@ -1,0 +1,5 @@
+2026/08/24 08:34:24 [emerg] 20240#13400: invalid number of arguments in "root" directive in C:\Users\CEPI\Desktop\samuellucas3b\nginx-1.31.3\nginx-1.31.3/conf/nginx.conf:24
+2026/08/24 08:35:04 [emerg] 9236#20300: invalid number of arguments in "root" directive in C:\Users\CEPI\Desktop\samuellucas3b\nginx-1.31.3\nginx-1.31.3/conf/nginx.conf:24
+2026/08/24 08:36:34 [emerg] 15012#21708: invalid number of arguments in "root" directive in C:\Users\CEPI\Desktop\samuellucas3b\nginx-1.31.3\nginx-1.31.3/conf/nginx.conf:24
+2026/08/24 08:39:10 [notice] 6356#4352: signal process started
+2026/08/24 08:40:31 [notice] 6880#18236: signal process started
